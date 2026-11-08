@@ -15,3 +15,6 @@ node_modules/
 
 # macOS-specific files
 .DS_Store
+
+# media and items removed with the content editor
+data/.trash/

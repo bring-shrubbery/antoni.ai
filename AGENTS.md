@@ -12,8 +12,8 @@ Use pnpm.
 | Command        | Action                                                          |
 | :------------- | :-------------------------------------------------------------- |
 | `pnpm install` | Install dependencies                                            |
-| `pnpm dev`     | Start the dev server at `localhost:4321`                        |
-| `pnpm build`   | Build the static site into `dist/`                              |
+| `pnpm dev`     | Start the dev server (with the content editor) at `localhost:4321` |
+| `pnpm build`   | Build the static site into `dist/`, then run `scripts/check-dist.mjs` |
 | `pnpm preview` | Serve the built `dist/` locally                                 |
 
 When starting the dev server, use background mode:
@@ -31,8 +31,8 @@ Everything on the site comes from local files and is read at build time:
 - `content/profile.json`: the CV. `general` (name, byline, about, profile
   photo, links) and the sections `contact`, `workExperience`, `education`,
   `projects`, `volunteering`, `certifications`, each `{ name, items }`.
-  Descriptions and the about text are Markdown. Types are in
-  `src/data/profile.ts`.
+  Descriptions and the about text are Markdown. Types and the fields the
+  editor shows per section are in `src/data/profile.ts`.
 - `data/media/`: images and videos, referenced from `profile.json` by
   filename (`profilePhoto`, and `attachments: [{ "file": "..." }]`). Images
   are resized to WebP during the build (`src/data/media.ts`); their size comes
@@ -40,6 +40,20 @@ Everything on the site comes from local files and is read at build time:
 
 Also generated from the content: `/cv.md` (the CV as Markdown; `/api/markdown`
 redirects there) and `/sitemap.xml`.
+
+## Content editing
+
+On the dev server, the toolbar's "Edit content" app (in `editor/`) edits the
+site in place: the general details and links, the profile photo, and every
+section's items (fields, order, adding and removing, project media uploads).
+It writes `content/profile.json`, saves uploads into `data/media/`, and moves
+media nothing refers to any more into `data/.trash/<session>/<original path>`.
+None of it is in production builds; `scripts/check-dist.mjs` fails the build if
+it ever is.
+
+When asked to commit content edits: review `git status` and `git diff` for
+`content/` and `data/`, and commit them together (media are in git;
+`data/.trash` is ignored). Empty `data/.trash` only when asked.
 
 ## Notes
 
@@ -53,4 +67,5 @@ redirects there) and `/sitemap.xml`.
 ## Documentation
 
 - [Astro](https://docs.astro.build)
+- [Dev toolbar apps](https://docs.astro.build/en/recipes/making-toolbar-apps/)
 - [Images](https://docs.astro.build/en/guides/images/)
