@@ -139,6 +139,8 @@ a {
   --text-xl: 20px;
 
   --font-weight-normal: 350;
+
+  --font-sans: "Lexend Variable", ui-sans-serif, system-ui, sans-serif;
 }
 
 @layer base {

@@ -1,6 +1,5 @@
 import React, { useState, useEffect, useRef } from "react";
 import useResizeObserver from "use-resize-observer";
-import styles from "./Scrollbar.module.css";
 
 type ScrollbarProps = {
   scrollview: React.RefObject<HTMLDivElement | null>;

@@ -1,7 +1,4 @@
-"use client";
-
 import { useRef, useState, useCallback } from "react";
-import Image from "next/image";
 import Scrollbar from "./Scrollbar";
 import Lightbox from "./Lightbox";
 import { AnimatePresence } from "framer-motion";
@@ -134,16 +131,18 @@ const Attachment: React.FC<AttachmentProps> = ({ media, onClick, projectName }) 
   let item: React.ReactNode = null;
   if (media.type === "image") {
     item = (
-      <Image
+      <img
         alt={projectName ? `Screenshot of ${projectName}` : "Project screenshot"}
-        src={media.url}
-        height={400}
-        width={800}
+        src={media.thumb ?? media.url}
+        width={media.width}
+        height={media.height}
+        loading="lazy"
+        decoding="async"
         className="object-cover w-full h-full shadow-lg"
       />
     );
   } else if (media.type === "video") {
-    item = <video src={media.url} autoPlay loop muted playsInline />;
+    item = <video src={media.thumb ?? media.url} autoPlay loop muted playsInline />;
   }
 
   return (

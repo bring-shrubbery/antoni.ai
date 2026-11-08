@@ -1,223 +1,56 @@
-# AGENTS.md – AI Agent Guidelines for `antoni.cv`
+# antoni.cv
 
-> This document describes how to navigate, build, and contribute effectively to this Turborepo monorepo, optimized for AI coding agents.
+A single-page CV and portfolio built with [Astro](https://astro.build) and
+deployed as a fully static site. The page itself is one React island
+(`src/components/Profile.tsx`, loaded with `client:load`) styled with
+Tailwind CSS v4.
 
-## 📋 Project Overview
+## Commands
 
-This is a **pnpm + Turborepo** monorepo containing:
+Use pnpm.
 
-| Package           | Path            | Description                                                            |
-| ----------------- | --------------- | ---------------------------------------------------------------------- |
-| `@apps/web`       | `apps/web/`     | Next.js 16 personal portfolio/CV website                               |
+| Command        | Action                                                          |
+| :------------- | :-------------------------------------------------------------- |
+| `pnpm install` | Install dependencies                                            |
+| `pnpm dev`     | Start the dev server at `localhost:4321`                        |
+| `pnpm build`   | Build the static site into `dist/`                              |
+| `pnpm preview` | Serve the built `dist/` locally                                 |
 
-### Tech Stack
-
-- **Package Manager**: pnpm (v10.18+)
-- **Build System**: Turborepo
-- **Runtime**: Node.js with ES Modules (`"type": "module"`)
-- **Language**: TypeScript (strict mode)
-- **Frontend**: React 19, Next.js 16, Tailwind CSS v4
-
----
-
-## 🚀 Quick Commands
-
-All commands should be run from the **repository root** unless otherwise specified.
-
-### Development
-
-```bash
-# Install dependencies
-pnpm install
-
-# Start all packages in dev mode
-pnpm dev
-
-# Start only the web app
-pnpm dev:web
-```
-
-### Building
-
-```bash
-# Build all packages (respects dependency order)
-pnpm build
-```
-
-### Production
-
-```bash
-# Start the production Next.js server
-pnpm start
-```
-
-### Linting
-
-```bash
-# Run linting across all packages
-pnpm lint
-```
-
----
-
-## 📁 Project Structure
+When starting the dev server, use background mode:
 
 ```
-antoni.cv/
-├── apps/
-│   └── web/                    # Next.js portfolio website
-│       ├── app/                # App Router pages and API routes
-│       │   ├── api/            # API routes
-│       │   ├── layout.tsx      # Root layout
-│       │   └── page.tsx        # Home page
-│       ├── components/         # React components
-│       │   └── ui/             # shadcn/ui components
-│       ├── content/            # Static content (profileData.json)
-│       ├── lib/                # Utilities and helpers
-│       └── public/             # Static assets
-│
-├── package.json                # Root package.json with turbo scripts
-├── turbo.json                  # Turborepo pipeline configuration
-├── pnpm-workspace.yaml         # pnpm workspace definition
-└── tsconfig.json               # Root TypeScript config
+pnpm astro dev --background
 ```
 
----
+Manage it with `pnpm astro dev stop`, `pnpm astro dev status` and `pnpm astro dev logs`.
 
-## 🔧 Configuration Files
+## Content
 
-### TypeScript Path Aliases
+Everything on the site comes from local files and is read at build time:
 
-In `apps/web/`, the `@/*` alias maps to the app root:
+- `content/profile.json`: the CV. `general` (name, byline, about, profile
+  photo, links) and the sections `contact`, `workExperience`, `education`,
+  `projects`, `volunteering`, `certifications`, each `{ name, items }`.
+  Descriptions and the about text are Markdown. Types are in
+  `src/data/profile.ts`.
+- `data/media/`: images and videos, referenced from `profile.json` by
+  filename (`profilePhoto`, and `attachments: [{ "file": "..." }]`). Images
+  are resized to WebP during the build (`src/data/media.ts`); their size comes
+  from the file, so nothing else needs to be recorded.
 
-```typescript
-import { loadCV } from "@/lib/loadCV";
-import { cn } from "@/lib/utils";
-```
+Also generated from the content: `/cv.md` (the CV as Markdown; `/api/markdown`
+redirects there) and `/sitemap.xml`.
 
----
+## Notes
 
-## 📦 Package Details
+- ES modules throughout (`"type": "module"`).
+- React 19 and Tailwind CSS v4 (configured in `src/styles.css`, loaded through
+  `@tailwindcss/vite`). `@/*` maps to `src/*`.
+- Dark mode: `src/layouts/Layout.astro` applies the saved or system theme
+  before paint; `src/components/dark-mode-toggle.tsx` switches it and stores it
+  under the `theme` key in localStorage.
 
-### `@apps/web` (Next.js Portfolio)
+## Documentation
 
-- **Framework**: Next.js 16 (App Router)
-- **Styling**: Tailwind CSS v4 with PostCSS
-- **Fonts**: Lexend (Google Fonts)
-- **Key Components**:
-  - `Profile.tsx` – Main profile/CV display
-  - `CVRenderer.tsx` – Renders CV sections
-  - `ProjectsRenderer.tsx` – Renders projects
-  - UI components in `components/ui/` (shadcn/ui style)
-
-**CV Data Location**: `apps/web/content/profileData.json`
-
----
-
-## 🧪 Development Workflow
-
-### 1. Making Changes to the Web App
-
-```bash
-# Start dev server
-pnpm dev:web
-
-# The app runs at http://localhost:3000
-```
-
----
-
-## ⚡ Turborepo Pipeline
-
-The `turbo.json` defines task dependencies:
-
-```json
-{
-  "build": {
-    "dependsOn": ["^build"], // Build deps first
-    "outputs": ["dist/**", ".next/**"]
-  },
-  "dev": {
-    "cache": false,
-    "persistent": true // Long-running
-  }
-}
-```
-
-**Key behaviors**:
-
-- Dev tasks run persistently (watch mode)
-
----
-
-## 🎯 Common Tasks for AI Agents
-
-### Adding a New Component to Web App
-
-1. Create component in `apps/web/components/`
-2. Use existing UI primitives from `components/ui/`
-3. Follow existing patterns (functional components, TypeScript)
-4. Use `cn()` utility for conditional classes
-
-### Modifying CV Content
-
-Edit `apps/web/content/profileData.json` – the structure includes:
-
-- `general` – Name, byline, avatar
-- `contact` – Contact information
-- `workExperience` – Work history
-- `education` – Education history
-- `projects` – Featured projects
-- `certifications` – Certificates
-- `volunteering` – Volunteer work
-
-### Adding a New API Route
-
-Create in `apps/web/app/api/<name>/route.ts`:
-
-```typescript
-export async function GET(request: Request) {
-  return Response.json({ data: "..." });
-}
-```
-
----
-
-## 🚨 Important Notes
-
-1. **ES Modules**: All packages use `"type": "module"`. Use `.js` extensions in imports where needed.
-
-2. **React 19**: This project uses React 19. Be aware of new features and potential breaking changes from React 18.
-
-3. **Tailwind CSS v4**: Uses the new Tailwind v4 syntax and configuration style.
-
-4. **Environment Variables**: The web app uses `dotenv-cli` to load `.env` files. The `with-env` script wraps commands:
-
-   ```bash
-   pnpm with-env next dev
-   ```
-
-5. **Workspace Protocol**: Internal dependencies use `workspace:*`:
-   ```json
-   "@scope/package": "workspace:*"
-   ```
-
----
-
-## 📚 Additional Resources
-
-- [Turborepo Docs](https://turbo.build/repo/docs)
-- [pnpm Workspaces](https://pnpm.io/workspaces)
-- [Drizzle ORM Docs](https://orm.drizzle.team/)
-- [tRPC Docs](https://trpc.io/docs)
-- [better-auth Docs](https://www.better-auth.com/)
-
-## Build Cleanup
-
-After running any build command (e.g. `pnpm build`), clean up orphaned Next.js compiler worker processes that may have been left behind if the build was interrupted:
-
-```bash
-pkill -9 -f "jest-worker/processChild" || true
-```
-
-This prevents zombie build workers from accumulating and consuming CPU in the background.
+- [Astro](https://docs.astro.build)
+- [Images](https://docs.astro.build/en/guides/images/)

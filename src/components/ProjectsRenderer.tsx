@@ -1,6 +1,3 @@
-"use client";
-
-import Link from "next/link";
 import Arrow12 from "./Arrow12";
 import Attachments from "./Attachments";
 import RichText from "./RichText";
@@ -46,9 +43,9 @@ const ProjectItem: React.FC<ProjectItemProps> = ({ experience }) => {
   if (experience.url) {
     title = (
       <>
-        <Link href={experience.url} target="_blank">
+        <a href={experience.url} target="_blank">
           {experience.heading}
-        </Link>
+        </a>
         <span className="whitespace-nowrap">
           <Arrow12 />
         </span>

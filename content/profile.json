@@ -1,6 +1,6 @@
 {
   "general": {
-    "profilePhoto": "/content/media/profilePhoto.jpg",
+    "profilePhoto": "profilePhoto.jpg",
     "username": "antoni",
     "displayName": "Antoni Silvestrovic",
     "profession": "Senior Reductionist",
@@ -44,10 +44,7 @@
         "description": "Customer support is a critical aspect of any business, but it can also be one of the most expensive. Many companies struggle to provide timely and effective support to their customers, leading to frustration and lost sales. Although there are many customer support solutions available, they often come with a hefty price tag. This is where One Dollar Chatbot comes in. It is a simple, yet powerful, customer support chatbot that can be set up in minutes and plans start at just $1 per month. It is designed to help businesses provide better support to their customers without breaking the bank.",
         "attachments": [
           {
-            "type": "image",
-            "width": 1920,
-            "height": 1080,
-            "url": "/content/media/one-dollar-chatbot.jpg"
+            "file": "one-dollar-chatbot.jpg"
           }
         ]
       },
@@ -61,10 +58,7 @@
         "description": "CompetiTaurus is a competitive analysis tool that helps businesses stay ahead of their competition. It provides insights into competitors' strategies, strengths, and weaknesses, allowing businesses to make informed decisions and improve their own strategies. With CompetiTaurus, businesses can track competitors' pricing, marketing campaigns, product launches, and more. The tool also offers customizable reports and alerts, making it easy for businesses to stay up-to-date on their competitors' activities.",
         "attachments": [
           {
-            "type": "image",
-            "width": 1920,
-            "height": 1080,
-            "url": "/content/media/competitaurus.png"
+            "file": "competitaurus.png"
           }
         ]
       },
@@ -77,10 +71,7 @@
         "description": "This project was written on the day GPT 5 was released. It's 100% vibe-coded in about 5-6 hours. It allows you to upload a sequence of photos, and it will stitch them together into a panorama. It uses OpenCV for image processing and does complex masking to ensure that the panorama is seamless, while running everything in the browser using WebAssembly.",
         "attachments": [
           {
-            "type": "image",
-            "width": 2072,
-            "height": 1096,
-            "url": "/content/media/panorama-stitcher.png"
+            "file": "panorama-stitcher.png"
           }
         ]
       },
@@ -93,10 +84,7 @@
         "description": "I've always liked photogrammetry, it brings a level of realism to 3D models that is hard to achieve otherwise. Apple has great photogrammetry tools, but you need image sequence for that. This project solves that problem by allowing you to upload a video and get an image sequence back.",
         "attachments": [
           {
-            "type": "image",
-            "width": 1920,
-            "height": 1080,
-            "url": "/content/media/video-to-sequence.jpg"
+            "file": "video-to-sequence.jpg"
           }
         ]
       },
@@ -110,10 +98,7 @@
         "description": "I've always liked how iOS has corner smoothing on its homepage icons, but always missed that in the front-end. This project solves this problem, by adding a small bit of JavaScript to calculate the corner-smoothed version of the element that you want to use, making it easy to make any element in your frontend application use corner smoothing.",
         "attachments": [
           {
-            "type": "image",
-            "width": 1766,
-            "height": 998,
-            "url": "/content/media/squircle-opengraph.png"
+            "file": "squircle-opengraph.png"
           }
         ]
       },
@@ -127,10 +112,7 @@
         "description": "Inspired by a meme, I created this random excuse generator which generated an excuse for not attending something via 3 part structure. Try it out to get the reason for not attending that party you don't want to go to!",
         "attachments": [
           {
-            "type": "image",
-            "width": 1966,
-            "height": 1090,
-            "url": "/content/media/Random-Excuse-Generator.png"
+            "file": "Random-Excuse-Generator.png"
           }
         ]
       },
@@ -143,10 +125,7 @@
         "description": "React hook that simplifies management of GDPR consent for JavaScript/TypeScript developers. This is something that I needed myself, and from the attention it's getting I see that I'm not alone. It's still in development, but with v1 release, it will cover all possible developer needs, including support for Vue, Svelte, and others.",
         "attachments": [
           {
-            "type": "image",
-            "width": 1244,
-            "height": 768,
-            "url": "/content/media/useCookieConsent.png"
+            "file": "useCookieConsent.png"
           }
         ]
       },
@@ -159,10 +138,7 @@
         "description": "This swift package allows adding a nice-looking tooltip to your SwiftUI app with one line of code. Can't come up with a simpler solution!",
         "attachments": [
           {
-            "type": "image",
-            "width": 2144,
-            "height": 1292,
-            "url": "/content/media/SwiftUI-Tooltip-1.png"
+            "file": "SwiftUI-Tooltip-1.png"
           }
         ]
       },
@@ -176,10 +152,7 @@
         "description": "A compiler that transforms SVG code into SwiftUI Shape structure. It allows converting SVG icons to Swift code to display in a SwiftUI app.",
         "attachments": [
           {
-            "type": "image",
-            "width": 2534,
-            "height": 1606,
-            "url": "/content/media/SVG-to-SwiftUI-compiler-at-Quassum.jpg"
+            "file": "SVG-to-SwiftUI-compiler-at-Quassum.jpg"
           }
         ]
       },
@@ -193,10 +166,7 @@
         "description": "This app lets users create polyrhythms with ease while also functioning as a regular metronome. It features an integrated tuner for the user to have the only two things they need to practice.",
         "attachments": [
           {
-            "type": "image",
-            "width": 1500,
-            "height": 1000,
-            "url": "/content/media/rythmic-mockup.jpg"
+            "file": "rythmic-mockup.jpg"
           }
         ]
       }

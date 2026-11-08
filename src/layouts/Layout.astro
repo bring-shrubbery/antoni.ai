@@ -1,0 +1,60 @@
+---
+import "@fontsource-variable/lexend";
+import "../styles.css";
+
+interface Props {
+  title: string;
+  description: string;
+  /** Absolute URL of the share image. */
+  image?: string;
+}
+
+const { title, description, image } = Astro.props;
+const canonical = new URL(Astro.url.pathname, Astro.site);
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonical} />
+    <link rel="icon" type="image/png" href="/icon.png" />
+    <link rel="sitemap" href="/sitemap.xml" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:site_name" content={title} />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    {image && <meta property="og:image" content={image} />}
+    {image && <meta property="og:image:alt" content={title} />}
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content={title} />
+    <meta name="twitter:description" content={description} />
+    {image && <meta name="twitter:image" content={image} />}
+
+    <!-- Applies the saved or system theme before the first paint. -->
+    <script is:inline>
+      try {
+        const saved = localStorage.getItem("theme");
+        const dark = saved === "dark" || ((!saved || saved === "system") && matchMedia("(prefers-color-scheme: dark)").matches);
+        document.documentElement.classList.toggle("dark", dark);
+        document.documentElement.style.colorScheme = dark ? "dark" : "light";
+      } catch {}
+    </script>
+    <slot name="head" />
+  </head>
+  <body class="font-sans">
+    <slot />
+    <script is:inline src="https://onedollarchatbot.com/script/g492j4c474wkzzcp5enj0" defer></script>
+    {
+      import.meta.env.PROD && (
+        <script is:inline defer src="https://analytics.quassum.com/script.js" data-website-id="5c8cdbba-eb31-4b71-a459-5405bf845521" />
+      )
+    }
+  </body>
+</html>

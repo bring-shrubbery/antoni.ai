@@ -202,7 +202,7 @@ const LightboxImage: React.FC<LightboxImageProps> = ({
 
   let attachment =
     media.type === "image" ? (
-      <img src={media.url} />
+      <img src={media.url} alt="" />
     ) : (
       <video src={media.url} autoPlay muted playsInline loop />
     );

@@ -1,0 +1,47 @@
+---
+import { getImage } from "astro:assets";
+import Layout from "../layouts/Layout.astro";
+import Profile from "../components/Profile";
+import { content, type Item } from "../data/profile";
+import { imageFile, resolveMedia } from "../data/media";
+
+const { general } = content;
+
+// Attachments become built media; everything else passes through.
+const resolve = async (items: Item[]) =>
+  Promise.all(items.map(async (item) => ({ ...item, attachments: await Promise.all((item.attachments ?? []).map(resolveMedia)) })));
+
+const photo = imageFile(general.profilePhoto);
+const avatar = await getImage({ src: photo, width: 192, height: 192, fit: "cover", format: "webp" });
+const share = new URL((await getImage({ src: photo, width: 400, height: 400, fit: "cover", format: "jpg" })).src, Astro.site).href;
+
+const cv = {
+  general: { ...general, profilePhoto: avatar.src },
+  allCV: [
+    content.contact,
+    { ...content.workExperience, items: await resolve(content.workExperience.items) },
+    { ...content.education, items: await resolve(content.education.items) },
+    { ...content.volunteering, items: await resolve(content.volunteering.items) },
+    { ...content.certifications, items: await resolve(content.certifications.items) },
+  ],
+  projects: await resolve(content.projects.items),
+};
+
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@type": "Person",
+  name: general.displayName,
+  url: Astro.site!.href.replace(/\/$/, ""),
+  jobTitle: "Software Engineer / Designer",
+  address: { "@type": "PostalAddress", addressLocality: "Vilnius", addressCountry: "Lithuania" },
+  image: share,
+  sameAs: general.websites.map((w) => w.url),
+};
+---
+
+<Layout title={general.displayName} description={general.byline} image={share}>
+  <script slot="head" type="application/ld+json" set:html={JSON.stringify(jsonLd).replace(/</g, "\\u003c")} />
+  <div class="px-6">
+    <Profile client:load cv={cv} />
+  </div>
+</Layout>

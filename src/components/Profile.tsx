@@ -1,29 +1,29 @@
-"use client";
-
-import Image from "next/image";
+import { useEffect, useState } from "react";
 import { Badge } from "./ui/badge";
-import Link from "next/link";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "./ui/tabs";
 import { CVRenderer } from "./CVRenderer";
 import { ProjectsRenderer } from "./ProjectsRenderer";
-import { DarkModeToggleLazy } from "./dark-mode-toggle-lazy";
-import { useState } from "react";
+import DarkModeToggle from "./dark-mode-toggle";
 import { StarIcon, StarOffIcon } from "lucide-react";
 import { cn } from "@/lib/utils";
 
-const Profile = ({ cv, tab }: { cv: any; tab?: string }) => {
-  const [tabState, setTabState] = useState(tab ?? "cv");
+const Profile = ({ cv }: { cv: any }) => {
+  const [tabState, setTabState] = useState("cv");
   const [isFav, setIsFav] = useState(false);
 
-  const filteredProjects = cv.allProjects
-    .at(0)
-    .items.filter((item: any) => (isFav ? item.fav : true));
+  // Links like /?tab=projects open on that tab.
+  useEffect(() => {
+    const tab = new URLSearchParams(location.search).get("tab");
+    if (tab === "cv" || tab === "projects") setTabState(tab);
+  }, []);
+
+  const filteredProjects = cv.projects.filter((item: any) => (isFav ? item.fav : true));
 
   return (
     <div className="w-full max-w-[540px] mx-auto py-12">
       <div className="flex items-center gap-6">
         <div className="size-24 rounded-full shrink-0 overflow-hidden">
-          <Image
+          <img
             src={cv.general.profilePhoto}
             alt={`${cv.general.displayName} profile photo`}
             width={96}
@@ -38,21 +38,20 @@ const Profile = ({ cv, tab }: { cv: any; tab?: string }) => {
             <div className="flex flex-wrap gap-2">
               {cv.general.websites
                 ? cv.general.websites.map((w: any, i: number) => (
-                    <Link href={w.url} key={w.id}>
+                    <a href={w.url} key={w.id}>
                       <Badge variant="outline" className="mt-2">
                         {w.label}
                       </Badge>
-                    </Link>
+                    </a>
                   ))
                 : null}
             </div>
           </div>
-          <DarkModeToggleLazy />
+          <DarkModeToggle />
         </div>
       </div>
 
       <Tabs
-        defaultValue={tab ?? "cv"}
         value={tabState}
         onValueChange={setTabState}
         className="my-2"
