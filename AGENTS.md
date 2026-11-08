@@ -15,6 +15,7 @@ Use pnpm.
 | `pnpm dev`     | Start the dev server (with the content editor) at `localhost:4321` |
 | `pnpm build`   | Build the static site into `dist/`, then run `scripts/check-dist.mjs` |
 | `pnpm preview` | Serve the built `dist/` locally                                 |
+| `pnpm run deploy` | Build and deploy to Cloudflare by hand (normally not needed) |
 
 When starting the dev server, use background mode:
 
@@ -39,7 +40,7 @@ Everything on the site comes from local files and is read at build time:
   from the file, so nothing else needs to be recorded.
 
 Also generated from the content: `/cv.md` (the CV as Markdown; `/api/markdown`
-redirects there) and `/sitemap.xml`.
+redirects there through `public/_redirects`) and `/sitemap.xml`.
 
 ## Content editing
 
@@ -54,6 +55,14 @@ it ever is.
 When asked to commit content edits: review `git status` and `git diff` for
 `content/` and `data/`, and commit them together (media are in git;
 `data/.trash` is ignored). Empty `data/.trash` only when asked.
+
+## Deploying
+
+The site is fully static and hosted on Cloudflare Workers as static assets
+(`wrangler.jsonc`): there is no Worker script, nothing runs per request.
+Workers Builds is connected to the GitHub repository, so every push to `main`
+runs `pnpm build` and `npx wrangler deploy`. Pushing `main` is the production
+release, so push only when what's committed is ready to go live.
 
 ## Notes
 

@@ -1,0 +1,12 @@
+// Cloudflare Workers config. The site is fully static: there is no Worker
+// script, so Cloudflare serves the built ./dist directory as assets and
+// nothing runs per request. Workers Builds deploys it on every push to main
+// (build command `pnpm build`, deploy command `npx wrangler deploy`).
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "antoni-cv",
+  "compatibility_date": "2026-11-01",
+  "assets": {
+    "directory": "./dist"
+  }
+}

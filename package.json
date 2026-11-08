@@ -10,6 +10,7 @@
     "dev": "astro dev",
     "build": "astro build && node scripts/check-dist.mjs",
     "preview": "astro preview",
+    "deploy": "pnpm build && wrangler deploy",
     "astro": "astro"
   },
   "dependencies": {
@@ -38,7 +39,8 @@
     "@types/node": "^24.19.2",
     "@types/react": "19.2.7",
     "@types/react-dom": "19.2.3",
-    "typescript": "^5.9.3"
+    "typescript": "^5.9.3",
+    "wrangler": "^4.158.0"
   },
   "pnpm": {
     "onlyBuiltDependencies": [
