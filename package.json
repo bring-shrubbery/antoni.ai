@@ -7,7 +7,6 @@
     "dev": "turbo dev",
     "dev:web": "turbo dev --filter=@apps/web",
     "build": "turbo build",
-    "build:cms": "turbo build --filter=@turbulence/cms",
     "start": "turbo start --filter=@apps/web",
     "lint": "turbo lint"
   },
