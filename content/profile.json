@@ -171,23 +171,23 @@
     "name": "Work Experience",
     "items": [
       {
-        "id": "LO4ktoRAiTweoKwmI4GCO",
+        "id": "swZfjfI__7AqtobgbtAc7",
         "year": "2025 — Now",
-        "heading": "Founder at One Dollar Chatbot",
-        "url": "https://onedollarchatbot.com/",
-        "description": "- Building a simple, affordable customer support chatbot solution for small businesses.\n- Handling everything from product development to marketing and customer support.\n- Learning a lot about business, marketing, sales, and customer support along the way.",
-        "title": "Founder",
-        "company": "One Dollar Chatbot",
+        "heading": "Founding Engineer at Fieldy",
+        "url": "https://www.fieldy.ai",
+        "description": "- Building the best personal AI Agent (Fieldy Sidekick)\n- Optimising AI workflows\n- Enabling other people to do more with less\n- Building scalable systems for rapidly growing product\n- Hating on Python",
+        "title": "Growth Engineer",
+        "company": "Fieldy",
         "location": "Vilnius, Lithuania"
       },
       {
-        "id": "swZfjfI__7AqtobgbtAc7",
-        "year": "2025 — Now",
-        "heading": "Growth Engineer at Fieldy",
-        "url": "https://fieldy.ai",
-        "description": "- Working closely with marketing team to optimize the sales pipeline\n- Building scalable systems together with the rest of the engineering team\n- Hating on Python",
-        "title": "Growth Engineer",
-        "company": "Fieldy",
+        "id": "LO4ktoRAiTweoKwmI4GCO",
+        "year": "2023 — Now",
+        "heading": "Founder at Quassum",
+        "url": "https://www.quassum.com/",
+        "description": "- Running AI-native development agency\n- Building useful products for 50'000+ users",
+        "title": "Founder",
+        "company": "One Dollar Chatbot",
         "location": "Vilnius, Lithuania"
       },
       {
