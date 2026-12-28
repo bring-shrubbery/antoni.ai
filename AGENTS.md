@@ -52,9 +52,17 @@ media nothing refers to any more into `data/.trash/<session>/<original path>`.
 None of it is in production builds; `scripts/check-dist.mjs` fails the build if
 it ever is.
 
-When asked to commit content edits: review `git status` and `git diff` for
+When committing content edits: review `git status` and `git diff` for
 `content/` and `data/`, and commit them together (media are in git;
 `data/.trash` is ignored). Empty `data/.trash` only when asked.
+
+## Git
+
+- Work directly on `main`; don't create a branch or a pull request unless
+  asked.
+- Commit finished work without waiting to be asked: once a change is done and
+  checked, commit it.
+- Don't push unless asked (see Deploying).
 
 ## Deploying
 
