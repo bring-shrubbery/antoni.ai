@@ -33,13 +33,13 @@
         "id": "1a2b3c4d5e6f7g8h9i0j",
         "fav": true,
         "year": "2025",
-        "heading": "One Dollar Chatbot",
-        "url": "https://onedollarchatbot.com/",
+        "heading": "FutureBase",
+        "url": "https://www.futurebase.io/",
         "collaborators": [],
-        "description": "Customer support is a critical aspect of any business, but it can also be one of the most expensive. Many companies struggle to provide timely and effective support to their customers, leading to frustration and lost sales. Although there are many customer support solutions available, they often come with a hefty price tag. This is where One Dollar Chatbot comes in. It is a simple, yet powerful, customer support chatbot that can be set up in minutes and plans start at just $1 per month. It is designed to help businesses provide better support to their customers without breaking the bank.",
+        "description": "FutureBase is one knowledge base that your team, your help site and your AI agents all answer from. It keeps pages in step with your website, Notion and Slack, and when a page goes out of date it suggests a fix for your team to approve. The agents answer customers and teammates only from the pages you've approved, through a chat bubble, a public help site and a shared inbox.",
         "attachments": [
           {
-            "file": "one-dollar-chatbot.jpg"
+            "file": "futurebase.png"
           }
         ]
       },
