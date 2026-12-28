@@ -63,7 +63,7 @@
         "heading": "Panorama Stitcher",
         "url": "https://panorama.antoni.ai/",
         "collaborators": [],
-        "description": "This project was written on the day GPT 5 was released. It's 100% vibe-coded in about 5-6 hours. It allows you to upload a sequence of photos, and it will stitch them together into a panorama. It uses OpenCV for image processing and does complex masking to ensure that the panorama is seamless, while running everything in the browser using WebAssembly.",
+        "description": "This project was written on the day GPT-5 was released. It's 100% vibe-coded in about 5-6 hours. It allows you to upload a sequence of photos, and it will stitch them together into a panorama. It uses OpenCV for image processing and does complex masking to ensure that the panorama is seamless, while running everything in the browser using WebAssembly.",
         "attachments": [
           {
             "file": "panorama-stitcher.png"
@@ -76,7 +76,7 @@
         "heading": "Video to Image Sequence Converter",
         "url": "https://video-to-sequence.antoni.ai/",
         "collaborators": [],
-        "description": "I've always liked photogrammetry, it brings a level of realism to 3D models that is hard to achieve otherwise. Apple has great photogrammetry tools, but you need image sequence for that. This project solves that problem by allowing you to upload a video and get an image sequence back.",
+        "description": "I've always liked photogrammetry, it brings a level of realism to 3D models that is hard to achieve otherwise. Apple has great photogrammetry tools, but you need an image sequence for that. This project solves that problem by allowing you to upload a video and get an image sequence back.",
         "attachments": [
           {
             "file": "video-to-sequence.jpg"
@@ -142,7 +142,7 @@
         "fav": true,
         "year": "2020",
         "heading": "SVG to SwiftUI",
-        "url": "http://svg-to-swiftui.quassum.com",
+        "url": "https://svg-to-swiftui.quassum.com",
         "collaborators": [],
         "description": "A compiler that transforms SVG code into SwiftUI Shape structure. It allows converting SVG icons to Swift code to display in a SwiftUI app.",
         "attachments": [
@@ -176,7 +176,7 @@
         "heading": "Founding Engineer at Fieldy",
         "url": "https://www.fieldy.ai",
         "description": "- Building the best personal AI Agent (Fieldy Sidekick)\n- Optimising AI workflows\n- Enabling other people to do more with less\n- Building scalable systems for rapidly growing product\n- Hating on Python",
-        "title": "Growth Engineer",
+        "title": "Founding Engineer",
         "company": "Fieldy",
         "location": "Vilnius, Lithuania"
       },
@@ -185,9 +185,9 @@
         "year": "2023 — Now",
         "heading": "Founder at Quassum",
         "url": "https://www.quassum.com/",
-        "description": "- Running AI-native development agency\n- Building useful products for 50'000+ users",
+        "description": "- Running AI-native development agency\n- Building useful products for 50,000+ users",
         "title": "Founder",
-        "company": "One Dollar Chatbot",
+        "company": "Quassum",
         "location": "Vilnius, Lithuania"
       },
       {
@@ -203,22 +203,22 @@
       {
         "id": "j2u8poKB5nKJOVhTKxde",
         "year": "2023 — 2024",
-        "heading": "Lead Frontend Engineer at Coingate",
+        "heading": "Lead Frontend Engineer at CoinGate",
         "url": "https://coingate.com",
-        "description": "* Leading Front-End Development team of 3 engineers to build solid foundation for the whole product overhaul, while collaborating with Design, Product and Backend teams. Pretty much everything you see in your browser was built by us.\n* Built most of CoinGate Design System which is used throughout CoinGate products, in close collaboration with design team.\n* Hiring new developers and mentoring junior developers.\n* Ensuring we achieve the best user experience while not sacrificing developer experience.\n* Working with TypeScript, Next.js, Jest, Tailwind CSS, GraphQL, React (TanStack) Query, Zustand, XState, and much more...",
+        "description": "* Led the Front-End Development team of 3 engineers to build a solid foundation for the whole product overhaul, while collaborating with Design, Product and Backend teams. Pretty much everything you see in your browser was built by us.\n* Built most of CoinGate Design System which is used throughout CoinGate products, in close collaboration with design team.\n* Hired new developers and mentored junior developers.\n* Ensured we achieved the best user experience without sacrificing developer experience.\n* Worked with TypeScript, Next.js, Jest, Tailwind CSS, GraphQL, React (TanStack) Query, Zustand, XState, and much more...",
         "title": "Lead Frontend Engineer",
-        "company": "Coingate",
+        "company": "CoinGate",
         "location": "Vilnius, Lithuania"
       },
       {
         "id": "bo4dfIQX55tqfrDLZ4va",
         "year": "2022 — 2023",
-        "heading": "Frontend Techlead at Sensmetry",
+        "heading": "Frontend Tech Lead at Sensmetry",
         "url": "https://sensmetry.com",
-        "description": "* Leading design and engineering work for all user-facing software.\n* Working with Next.js, Prisma, tRPC, Astro, TailwindCSS, PostgreSQL and much more...\n* Mentored C++ to become TypeScript engineers.\n* Designed and implemented a brand style and logo for the company.\n* Deploying products using Google Cloud Platform (GCP) and Kubernetes configurations.",
-        "title": "Frontend Techlead",
+        "description": "* Led design and engineering work for all user-facing software.\n* Worked with Next.js, Prisma, tRPC, Astro, TailwindCSS, PostgreSQL and much more...\n* Mentored C++ engineers to become TypeScript engineers.\n* Designed and implemented a brand style and logo for the company.\n* Deployed products using Google Cloud Platform (GCP) and Kubernetes configurations.",
+        "title": "Frontend Tech Lead",
         "company": "Sensmetry",
-        "location": "Vilnius"
+        "location": "Vilnius, Lithuania"
       },
       {
         "id": "BGOhbIPzFf9OQrk5qPak",
@@ -235,7 +235,7 @@
         "year": "2021 — 2022",
         "heading": "Part-Time DevOps Engineer at Sensmetry",
         "url": "https://sensmetry.com/",
-        "description": "* Working on infrastructure tasks ranging from Development to Deployment and Quality Assurance.\n\n* Creating deployment configurations for deploying AI models and reliability systems with Kubernetes / Helm.\n\n* Re-wrote company site into a JAM-stack frontend website with Next.js, TypeScript, TailwindCSS, and NetlifyCMS.\n\n* Tech used includes: Google Cloud Platform (GCP), Kubernetes, Docker, Nix, JavaScript/TypeScript, Next.js, TailwindCSS, NetlifyCMS.",
+        "description": "* Worked on infrastructure tasks ranging from Development to Deployment and Quality Assurance.\n\n* Created deployment configurations for deploying AI models and reliability systems with Kubernetes / Helm.\n\n* Re-wrote company site into a JAM-stack frontend website with Next.js, TypeScript, TailwindCSS, and NetlifyCMS.\n\n* Tech used includes: Google Cloud Platform (GCP), Kubernetes, Docker, Nix, JavaScript/TypeScript, Next.js, TailwindCSS, NetlifyCMS.",
         "title": "Part-Time DevOps Engineer",
         "company": "Sensmetry",
         "location": "Vilnius, Lithuania"
@@ -269,12 +269,12 @@
       {
         "id": "yNVsFczjmjNWk6qD75JA",
         "year": "2019",
-        "heading": "Teaching Assistant at St. Andrews University",
+        "heading": "Teaching Assistant at University of St Andrews",
         "url": null,
-        "description": "Volunteered to be a lab teaching assistant for a JavaScript course at the St. Andrews University.",
+        "description": "Volunteered to be a lab teaching assistant for a JavaScript course at the University of St Andrews.",
         "type": "volunteering",
         "title": "Teaching Assistant",
-        "organization": "St. Andrews University",
+        "organization": "University of St Andrews",
         "location": "St. Andrews"
       }
     ]
@@ -285,21 +285,21 @@
       {
         "id": "G0RUsiFm6Lrj6EUcfZvV",
         "year": "2019 — 2020",
-        "heading": "MSc Artificial Intelligence at St. Andrews University",
+        "heading": "MSc Artificial Intelligence at University of St Andrews",
         "url": "https://www.st-andrews.ac.uk",
         "description": "After dabbling in simple neural network design I decided to join this course to learn more about AI in a more structured way. This experience taught me a lot about AI and made me able to research and create my own AI with the most suitable approach.",
         "degree": "MSc Artificial Intelligence",
-        "school": "St. Andrews University",
+        "school": "University of St Andrews",
         "location": "St. Andrews, UK"
       },
       {
         "id": "dtZdMv7tYEBBhty7Nc53",
         "year": "2016 — 2019",
-        "heading": "BEng Computer Science and Electronic Engineering at Liverpool University",
+        "heading": "BEng Computer Science and Electronic Engineering at University of Liverpool",
         "url": "https://www.liverpool.ac.uk",
         "description": "Here I learned the full spectrum of how computers work - from designing my own silicon chip or making my own signal amplifier to data structures, game theory, neural networks, compiler architecture and a lot more.",
         "degree": "BEng Computer Science and Electronic Engineering",
-        "school": "Liverpool University",
+        "school": "University of Liverpool",
         "location": "Liverpool, UK"
       },
       {
@@ -307,7 +307,7 @@
         "year": "2012 — 2016",
         "heading": "Vienožinskio Art School",
         "url": "https://naujojivilnia.vienozinskis.lt",
-        "description": "4-year art school study where I learned most of I know about sculpture, composition, painting, sketching, photography, design and art history.",
+        "description": "4-year art school study where I learned most of what I know about sculpture, composition, painting, sketching, photography, design and art history.",
         "school": "Vienožinskio Art School",
         "location": "Vilnius"
       }
