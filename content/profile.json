@@ -59,27 +59,15 @@
       },
       {
         "id": "UVul8MuPc1wMRKCjk7vwt",
+        "fav": true,
         "year": "2025",
         "heading": "Panorama Stitcher",
         "url": "https://panorama.antoni.ai/",
         "collaborators": [],
-        "description": "This project was written on the day GPT-5 was released. It's 100% vibe-coded in about 5-6 hours. It allows you to upload a sequence of photos, and it will stitch them together into a panorama. It uses OpenCV for image processing and does complex masking to ensure that the panorama is seamless, while running everything in the browser using WebAssembly.",
+        "description": "Drop in a sequence of photos and get a seamless panorama back. It runs entirely in the browser: OpenCV compiled to WebAssembly does the image processing, with masking to hide the seams between photos.",
         "attachments": [
           {
             "file": "panorama-stitcher.png"
-          }
-        ]
-      },
-      {
-        "id": "2a3b4c5d6e7f8g9h0i1j",
-        "year": "2024",
-        "heading": "Video to Image Sequence Converter",
-        "url": "https://video-to-sequence.antoni.ai/",
-        "collaborators": [],
-        "description": "I've always liked photogrammetry, it brings a level of realism to 3D models that is hard to achieve otherwise. Apple has great photogrammetry tools, but you need an image sequence for that. This project solves that problem by allowing you to upload a video and get an image sequence back.",
-        "attachments": [
-          {
-            "file": "video-to-sequence.jpg"
           }
         ]
       },
@@ -94,20 +82,6 @@
         "attachments": [
           {
             "file": "squircle-opengraph.png"
-          }
-        ]
-      },
-      {
-        "id": "m500zGmx1mqtmAy3I2iV",
-        "fav": true,
-        "year": "2022",
-        "heading": "Random Excuse Generator",
-        "url": "https://github.com/bring-shrubbery/excuse-generator",
-        "collaborators": [],
-        "description": "Inspired by a meme, I created this random excuse generator which generated an excuse for not attending something via 3 part structure. Try it out to get the reason for not attending that party you don't want to go to!",
-        "attachments": [
-          {
-            "file": "Random-Excuse-Generator.png"
           }
         ]
       },
@@ -175,7 +149,7 @@
         "year": "2025 — Now",
         "heading": "Founding Engineer at Fieldy",
         "url": "https://www.fieldy.ai",
-        "description": "- Building the best personal AI Agent (Fieldy Sidekick)\n- Rebuilt most of the backend in TypeScript and introduced a monorepo that runs all of the company's software\n- Got Fieldy CASA certified; now working towards SOC 2 Type II and ISO 27001 certification\n- Optimising agent-first development workflows\n- Enabling other people to do more with less\n- Building scalable systems for a rapidly growing product",
+        "description": "- Building the best personal AI Agent (Fieldy Sidekick)\n- Rebuilt most of the backend in TypeScript and introduced a monorepo that runs all of the company's software\n- Got Fieldy CASA certified; now working towards SOC 2 Type II and ISO 27001 certification\n- Optimising agent-first development workflows\n- Building scalable systems for a rapidly growing product",
         "title": "Founding Engineer",
         "company": "Fieldy",
         "location": "Vilnius, Lithuania"
@@ -195,7 +169,7 @@
         "year": "2024 — 2025",
         "heading": "Head of Frontend at CoinGate",
         "url": "https://coingate.com",
-        "description": "- Engineered the platform - Designed and scaled a TypeScript + Node.js monorepo (3 web apps + supporting packages) with automated CI/CD, testing, monitoring, tracing, etc.\n- Led a team of 4 front end engineers - Hired, mentored, and hands-on paired with 4 engineers; ran architecture spikes, code reviews, and 1:1s focused on clear, maintainable code and rapid, safe releases.\n- Partnered across the org - Worked daily with CEO, CTO, Product, Design, and Backend leads to turn strategy into working software; demoed directly to clients and internal stakeholders.",
+        "description": "- Promoted from Lead Frontend Engineer.\n- Engineered the platform - Designed and scaled a TypeScript + Node.js monorepo (3 web apps + supporting packages) with automated CI/CD, testing, monitoring, tracing, etc.\n- Led a team of 4 front end engineers - Hired, mentored, and hands-on paired with 4 engineers; ran architecture spikes, code reviews, and 1:1s focused on clear, maintainable code and rapid, safe releases.\n- Partnered across the org - Worked daily with CEO, CTO, Product, Design, and Backend leads to turn strategy into working software; demoed directly to clients and internal stakeholders.",
         "title": "Head of Frontend",
         "company": "CoinGate",
         "location": "Vilnius, Lithuania"
@@ -225,7 +199,7 @@
         "year": "2021 — 2022",
         "heading": "Senior Frontend Engineer at TeleSoftas",
         "url": "https://telesoftas.com",
-        "description": "Worked with multiple clients, developing different big projects, ranging from admin panels to e-commerce platforms. This is also where I've found most Frontend Engineer friends in a single company.\n\nI've also improved overall DX by pushing for better tooling. This includes, but is not limited to:\n\n* Switching MaterialUI to ChakraUI in one of the projects in under 1 month.\n\n* Convincing the whole FE team to shift from Redux to a hybrid approach with Zustand, React Context and Hooks.\n\n* Introducing React Query to the FE team and the projects I've worked on.",
+        "description": "Worked with multiple clients, developing different big projects, ranging from admin panels to e-commerce platforms.\n\nI've also improved overall DX by pushing for better tooling. This includes, but is not limited to:\n\n* Switching MaterialUI to ChakraUI in one of the projects in under 1 month.\n\n* Convincing the whole FE team to shift from Redux to a hybrid approach with Zustand, React Context and Hooks.\n\n* Introducing React Query to the FE team and the projects I've worked on.",
         "title": "Senior Frontend Engineer",
         "company": "TeleSoftas",
         "location": "Vilnius, Lithuania"
@@ -242,7 +216,7 @@
       },
       {
         "id": "WEFWLenNLspb7sVQZal8",
-        "year": "2019 — 2020",
+        "year": "2020 — 2021",
         "heading": "Software Engineer at Innovattic",
         "url": "https://www.innovattic.com/en/",
         "description": "* Worked with multiple clients on projects with React.js, Styled Components, Sass, AWS, Node.js, Unity 3D, and some other technologies.\n* Built and maintained numerous admin panels, dashboards, and user-facing websites.\n* Introduced Next.js, ChakraUI, and React-Query for faster frontend workflow and performance.\n* Created a deployment setup for Next.js on AWS for frontend projects.\n* Created Amazon Web Services (AWS) deployments for multiple new MVP projects.",
@@ -344,6 +318,12 @@
         "platform": "Github",
         "handle": "bring-shrubbery",
         "url": "https://github.com/bring-shrubbery"
+      },
+      {
+        "id": "3",
+        "platform": "LinkedIn",
+        "handle": "antoni-silvestrovic",
+        "url": "https://linkedin.com/in/antoni-silvestrovic"
       }
     ]
   }
