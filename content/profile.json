@@ -90,7 +90,7 @@
         "heading": "SquircleJS",
         "url": "https://squircle.js.org/",
         "collaborators": [],
-        "description": "I've always liked how iOS has corner smoothing on its homepage icons, but always missed that in the front-end. This project solves this problem, by adding a small bit of JavaScript to calculate the corner-smoothed version of the element that you want to use, making it easy to make any element in your frontend application use corner smoothing.",
+        "description": "I've always liked how iOS has corner smoothing on its homepage icons, but always missed that in the front-end. This project solves this problem, by adding a small bit of JavaScript to calculate the corner-smoothed version of the element that you want to use, making it easy to make any element in your frontend application use corner smoothing. It has 300+ stars on GitHub, and its React package is downloaded 60,000+ times a month from npm.",
         "attachments": [
           {
             "file": "squircle-opengraph.png"
@@ -115,9 +115,9 @@
         "id": "o3ddyEfWR51Nv6sxupnh",
         "year": "2021",
         "heading": "useCookieConsent",
-        "url": "https://github.com/use-cookie-consent/use-cookie-consent",
+        "url": "https://github.com/bring-shrubbery/use-cookie-consent",
         "collaborators": [],
-        "description": "React hook that simplifies management of GDPR consent for JavaScript/TypeScript developers. This is something that I needed myself, and from the attention it's getting I see that I'm not alone. It's still in development, but with v1 release, it will cover all possible developer needs, including support for Vue, Svelte, and others.",
+        "description": "React hook that simplifies management of GDPR consent for JavaScript/TypeScript developers. This is something that I needed myself, and from the attention it's getting I see that I'm not alone. It has 400+ stars on GitHub and 5,000+ npm downloads a month.",
         "attachments": [
           {
             "file": "useCookieConsent.png"
@@ -130,7 +130,7 @@
         "heading": "SwiftUI Tooltip",
         "url": "https://github.com/quassum/SwiftUI-Tooltip",
         "collaborators": [],
-        "description": "This swift package allows adding a nice-looking tooltip to your SwiftUI app with one line of code. Can't come up with a simpler solution!",
+        "description": "This swift package allows adding a nice-looking tooltip to your SwiftUI app with one line of code. Can't come up with a simpler solution! It has 370+ stars on GitHub.",
         "attachments": [
           {
             "file": "SwiftUI-Tooltip-1.png"
@@ -144,7 +144,7 @@
         "heading": "SVG to SwiftUI",
         "url": "https://svg-to-swiftui.quassum.com",
         "collaborators": [],
-        "description": "A compiler that transforms SVG code into SwiftUI Shape structure. It allows converting SVG icons to Swift code to display in a SwiftUI app.",
+        "description": "A compiler that transforms SVG code into SwiftUI Shape structure. It allows converting SVG icons to Swift code to display in a SwiftUI app. It is open source, with 1,100+ stars on GitHub.",
         "attachments": [
           {
             "file": "SVG-to-SwiftUI-compiler-at-Quassum.jpg"
@@ -158,7 +158,7 @@
         "heading": "rythmic",
         "url": "https://apps.apple.com/app/rythmic/id1515876711",
         "collaborators": [],
-        "description": "This app lets users create polyrhythms with ease while also functioning as a regular metronome. It features an integrated tuner for the user to have the only two things they need to practice.",
+        "description": "This app lets users create polyrhythms with ease while also functioning as a regular metronome. It features an integrated tuner for the user to have the only two things they need to practice. It has 10,000+ users.",
         "attachments": [
           {
             "file": "rythmic-mockup.jpg"
@@ -175,7 +175,7 @@
         "year": "2025 — Now",
         "heading": "Founding Engineer at Fieldy",
         "url": "https://www.fieldy.ai",
-        "description": "- Building the best personal AI Agent (Fieldy Sidekick)\n- Optimising AI workflows\n- Enabling other people to do more with less\n- Building scalable systems for rapidly growing product\n- Hating on Python",
+        "description": "- Building the best personal AI Agent (Fieldy Sidekick)\n- Rebuilt most of the backend in TypeScript and introduced a monorepo that runs all of the company's software\n- Got Fieldy CASA certified; now working towards SOC 2 Type II and ISO 27001 certification\n- Optimising agent-first development workflows\n- Enabling other people to do more with less\n- Building scalable systems for a rapidly growing product",
         "title": "Founding Engineer",
         "company": "Fieldy",
         "location": "Vilnius, Lithuania"
@@ -185,7 +185,7 @@
         "year": "2023 — Now",
         "heading": "Founder at Quassum",
         "url": "https://www.quassum.com/",
-        "description": "- Running AI-native development agency\n- Building useful products for 50,000+ users",
+        "description": "- Running a product studio that gets AI-built products ready for real customers\n- Shipped 25+ products of our own, including [FutureBase](https://www.futurebase.io/), Rythmic (10,000+ users), VSKS Keyboard (5,000+ users) and WidgetAI (3,000+ users)\n- Maintaining open-source tools used by other developers: Squircle.JS (60,000+ npm downloads a month) and SVG to SwiftUI (1,100+ GitHub stars)",
         "title": "Founder",
         "company": "Quassum",
         "location": "Vilnius, Lithuania"
